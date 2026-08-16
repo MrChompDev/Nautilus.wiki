@@ -52,18 +52,18 @@ page:
 
 | App | Shortcut | Memory | Page |
 | :--- | :--- | :--- | :--- |
-| **Abyssal IDE** | `Ctrl+Alt+A` | 80 MB | [Abyssal](Abyssal.md) |
-| **Surfline Browser** | `Ctrl+Alt+S` | 250 MB | [Surfline](Surfline.md) |
-| **Riptide Audio** | `Ctrl+Alt+R` | 60 MB | [Riptide](Riptide.md) |
-| **Cinema** | `Ctrl+Alt+M` | 180 MB | [Cinema](Cinema.md) |
-| **Logbook** | `Ctrl+Alt+L` | 40 MB | [Logbook](Logbook.md) |
-| **Mariner** | `Ctrl+Alt+E` | 20 MB | [Mariner](Mariner.md) |
-| **Current Telemetry** | `Ctrl+Alt+C` | 15 MB | [Current](Current.md) |
-| **Harbor File Manager** | `Ctrl+Alt+H` | 30 MB | [Harbor](Harbor.md) |
-| **Tide Terminal** | `Ctrl+Alt+T` | 25 MB | [Tide](Tide.md) |
-| **Anchor Settings** | `Ctrl+Alt+,` | 20 MB | [Anchor](Anchor.md) |
-| **Kraken AI** | `Ctrl+Alt+K` | 120 MB | [Kraken](Kraken.md) |
-| **Reef Messenger** | `Ctrl+Alt+Z` | 40 MB | [Reef](Reef.md) |
+| **Abyssal IDE** | `Ctrl+Alt+A` | 80 MB | [Abyssal](https://github.com/MrChompDev/Nautilus/wiki/Abyssal) |
+| **Surfline Browser** | `Ctrl+Alt+S` | 250 MB | [Surfline](https://github.com/MrChompDev/Nautilus/wiki/Surfline) |
+| **Riptide Audio** | `Ctrl+Alt+R` | 60 MB | [Riptide](https://github.com/MrChompDev/Nautilus/wiki/Riptide) |
+| **Cinema** | `Ctrl+Alt+M` | 180 MB | [Cinema](https://github.com/MrChompDev/Nautilus/wiki/Cinema) |
+| **Logbook** | `Ctrl+Alt+L` | 40 MB | [Logbook](https://github.com/MrChompDev/Nautilus/wiki/Logbook) |
+| **Mariner** | `Ctrl+Alt+E` | 20 MB | [Mariner](https://github.com/MrChompDev/Nautilus/wiki/Mariner) |
+| **Current Telemetry** | `Ctrl+Alt+C` | 15 MB | [Current](https://github.com/MrChompDev/Nautilus/wiki/Current) |
+| **Harbor File Manager** | `Ctrl+Alt+H` | 30 MB | [Harbor](https://github.com/MrChompDev/Nautilus/wiki/Harbor) |
+| **Tide Terminal** | `Ctrl+Alt+T` | 25 MB | [Tide](https://github.com/MrChompDev/Nautilus/wiki/Tide) |
+| **Anchor Settings** | `Ctrl+Alt+,` | 20 MB | [Anchor](https://github.com/MrChompDev/Nautilus/wiki/Anchor) |
+| **Kraken AI** | `Ctrl+Alt+K` | 120 MB | [Kraken](https://github.com/MrChompDev/Nautilus/wiki/Kraken) |
+| **Reef Messenger** | `Ctrl+Alt+Z` | 40 MB | [Reef](https://github.com/MrChompDev/Nautilus/wiki/Reef) |
 
 ## Shell & System
 
