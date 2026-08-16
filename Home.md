@@ -124,6 +124,9 @@ python3 tests/test_kraken_agents.py
 python3 tests/test_kraken_providers.py
 ```
 
-See the [README](../README.md) for full installation instructions, the
-[PROJECT_MAP](../PROJECT_MAP.md) for the repository layout, and
-[PROJECT_BRAIN.py](../PROJECT_BRAIN.py) for the architecture knowledge map.
+See the [README](https://github.com/MrChompDev/Nautilus/blob/main/README.md)
+for full installation instructions, the
+[PROJECT_MAP](https://github.com/MrChompDev/Nautilus/blob/main/PROJECT_MAP.md)
+for the repository layout, and
+[PROJECT_BRAIN.py](https://github.com/MrChompDev/Nautilus/blob/main/PROJECT_BRAIN.py)
+for the architecture knowledge map.
